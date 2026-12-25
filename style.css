@@ -1,0 +1,37 @@
+:root { --ink: #0d0d0d; --lime: #c8ff2e; --dark: #171716; --side: clamp(20px, 4.5vw, 72px); }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--ink); font: 18px/1.5 Montserrat, system-ui, sans-serif; background: linear-gradient(#0000000b 1px, transparent 1px) 0 0/50px 50px, linear-gradient(90deg, #0000000b 1px, transparent 1px) 0 0/50px 50px, #f3f3f1; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 22px var(--side) 0; }
+.name { margin: 0; font-weight: 700; }
+nav { display: flex; gap: clamp(14px, 3vw, 32px); }
+a { color: inherit; text-underline-offset: .2em; }
+nav a { padding: 10px 0; font-weight: 500; }
+main { padding: 0 var(--side); }
+h1 { margin: clamp(24px, 4vh, 48px) 0 clamp(22px, 3.6vh, 40px); max-width: 17ch; font-size: clamp(2.5rem, 6.5vw, 6rem); line-height: 1.06; letter-spacing: -.05em; font-weight: 400; text-wrap: balance; }
+h2 { margin: 0 0 32px; font-size: clamp(2rem, 4.4vw, 3.9rem); line-height: 1.1; letter-spacing: -.045em; font-weight: 400; }
+em { font-weight: 800; }
+mark { background: var(--lime); color: inherit; padding: 0 .1em; }
+
+.floor { position: relative; height: clamp(380px, 62vh, 680px); border-radius: 20px; overflow: hidden; background: var(--dark); color: #fff; }
+.floor canvas { display: block; width: 100%; height: 100%; cursor: crosshair; touch-action: pan-y; }
+.floor p { position: absolute; left: 24px; top: 20px; margin: 0; padding-right: 24px; pointer-events: none; font-weight: 500; }
+.floor.none { display: none; }
+
+section { padding-top: clamp(72px, 12vh, 140px); }
+ul { list-style: none; margin: 0; padding: 0; }
+.demos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 36px 24px; }
+.demos a { display: block; text-decoration: none; }
+.demos img { display: block; width: 100%; height: auto; border: 2px solid var(--ink); }
+.demos b { display: inline-block; margin-top: 14px; font-size: 1.3rem; letter-spacing: -.02em; }
+.demos a:hover b { background: var(--lime); }
+.paths { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 480px), 1fr)); gap: 24px; }
+.paths a { display: block; border: 2px solid var(--ink); }
+.paths a:hover { outline: 5px solid var(--lime); }
+.paths img { display: block; width: 100%; height: auto; }
+
+footer { margin-top: clamp(72px, 12vh, 140px); padding: 48px var(--side); background: var(--dark); color: #fff; font-size: 1.15rem; }
+footer p { margin: 0 0 18px; max-width: 60ch; }
+footer p:last-child { display: flex; flex-wrap: wrap; gap: 10px 28px; margin: 0; }
+:focus-visible { outline: 4px solid #4c7dff; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
