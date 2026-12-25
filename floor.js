@@ -3,10 +3,10 @@ import * as THREE from 'three';
 
 const PROJECTS = [
   ['AR Portal Worlds', 'portal', '/ar-portal-worlds/'],
-  ['Earthquake Globe', 'globe', '/earthquake-globe-xr/'],
+  ['Cyberattack Globe', 'globe', '/cyber-attack-globe/'],
   ['Glasses Try-On', 'glasses', '/glasses-try-on-ar/'],
   ['Furniture in AR', 'furniture', '/ar-furniture-configurator/'],
-  ['Physics Sandbox', 'physics', '/xr-physics-sandbox/'],
+  ['Physics Game', 'physics', '/xr-physics-sandbox/'],
   ['Agent Memory Lab', 'memory', '/agent-memory-lab/'],
   ['Prompt Injection Lab', 'injection', '/prompt-injection-lab/'],
 ];
