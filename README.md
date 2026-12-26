@@ -1,6 +1,6 @@
 # chhavi-gg.github.io
 
-[![Projects standing up one by one on a floor of dots](preview.gif)](https://chhavi-gg.github.io/)
+[![Three projects standing on a floor of dots](preview.jpg)](https://chhavi-gg.github.io/)
 
 My front page: **[chhavi-gg.github.io](https://chhavi-gg.github.io/)**. Click the floor to place a project, then click the project to open it. It works like placing something in a room with AR.
 
