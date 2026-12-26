@@ -15,11 +15,12 @@
 <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js">
 <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.core.js">
 <script type="module" src="floor.js"></script>
+<script type="module" src="stories.js"></script>
 </head>
 <body>
 <header>
   <p class="name">Chhavi Garg</p>
-  <nav><a href="#try">Try</a><a href="#learn">Learn</a><a href="https://github.com/chhavi-gg">GitHub</a></nav>
+  <nav><a href="#try">Try</a><a href="#how">See how</a><a href="#learn">Learn</a><a href="https://github.com/chhavi-gg">GitHub</a></nav>
 </header>
 
 <main>
@@ -45,9 +46,24 @@
     </ul>
   </section>
 
+  <section id="how">
+    <h2>See how it <mark>works</mark></h2>
+    <div id="which"></div>
+    <div class="story">
+      <div id="scene"><canvas role="img" aria-label="A 3D picture of the step described next to it"></canvas></div>
+      <div>
+        <ol id="steps"></ol>
+        <div class="go"><button id="forward">Next step</button><a id="more" href="#learn">Learn more</a></div>
+      </div>
+    </div>
+  </section>
+
   <section id="learn">
     <h2>Learn it <mark>step by step</mark></h2>
     <ul class="paths">
+      <li><a href="/python-for-ai-step-by-step/"><img src="img/python-for-ai-step-by-step.jpg" alt="Learn Python for AI in twelve steps that run in the page" width="1200" height="675" loading="lazy"></a></li>
+      <li><a href="/threejs-step-by-step/"><img src="img/threejs-step-by-step.jpg" alt="Learn three.js in twelve steps: build a lighthouse on an island" width="1200" height="675" loading="lazy"></a></li>
+      <li><a href="/ten-webxr-projects/"><img src="img/ten-webxr-projects.jpg" alt="Ten projects with WebXR, from painting a ball to a shared room" width="1200" height="675" loading="lazy"></a></li>
       <li><a href="https://github.com/chhavi-gg/ten-gemini-projects"><img src="img/ten-gemini-projects.jpg" alt="Ten projects with Gemini, from explaining anything to an agent on a web page" width="1200" height="675" loading="lazy"></a></li>
       <li><a href="https://github.com/chhavi-gg/ten-openai-projects"><img src="img/ten-openai-projects.jpg" alt="Ten projects with OpenAI, from rewriting a message to a quiz on a web page" width="1200" height="675" loading="lazy"></a></li>
       <li><a href="https://github.com/chhavi-gg/ten-claude-projects"><img src="img/ten-claude-projects.jpg" alt="Ten projects with the Claude API, from a letter in plain words to a help page" width="1200" height="675" loading="lazy"></a></li>
