@@ -1,7 +1,7 @@
 // Three ideas, each in five steps. Every object has one place per step and glides to it.
 import * as THREE from 'three';
 
-const LIME = '#c8ff2e', INK = '#0d0d0d', CORAL = '#ff6a4d', PAPER = '#eceee7', SOFT = '#c9cdc3';
+const RED = '#d92323', INK = '#101b33', BLUE = '#1b5fd9', PAPER = '#eef0f4', SOFT = '#c5ccd6';
 const STORIES = [
   { name: 'How AR finds your floor', turn: 0.42, link: ['Build it yourself', 'https://github.com/chhavi-gg/webxr-lessons'], build: ar, steps: [
     ['The camera looks', 'Your phone sees only a flat picture of the room. It doesn’t know what is near or far.'],
@@ -79,7 +79,7 @@ function put(object, ...places) {
 }
 function words(text, size = 0.3) {
   const canvas = document.createElement('canvas'), pen = canvas.getContext('2d');
-  const font = '700 64px Montserrat, system-ui, sans-serif';
+  const font = '700 64px Plus Jakarta Sans, system-ui, sans-serif';
   pen.font = font;
   canvas.width = pen.measureText(text).width + 60;
   canvas.height = 100;
@@ -111,24 +111,24 @@ function ar() {
   put(cube(5, 2.4, 0.1, PAPER), [0, 1.2, -1.8, 1]);
   put(cube(1.5, 1, 0.06, SOFT), [-1.1, 1.45, -1.72, 1]);
   put(cube(0.9, 0.62, 0.62, SOFT), [1.7, 0.31, -1.3, 1]);
-  const phone = new THREE.Group(), glass = cube(0.42, 0.78, 0.02, LIME);
+  const phone = new THREE.Group(), glass = cube(0.42, 0.78, 0.02, RED);
   glass.position.z = 0.03;
   phone.add(cube(0.5, 0.95, 0.06, INK), glass);
   phone.rotation.set(-0.35, 0.15, 0);
   put(phone, [-0.7, 1.35, 1.9, 1], [-0.7, 1.35, 1.9, 1], [0.9, 1.35, 1.9, 1], [0.1, 1.35, 1.9, 1], [0.1, 1.35, 1.9, 1]);
   const ball = new THREE.SphereGeometry(0.055, 16, 12);
   const floor = [[-1.9, 0.6], [-1.2, -0.7], [-0.4, 0.2], [0.3, -0.9], [0.6, 0.7], [1.3, 0.1], [2, 0.9], [-1.6, 1.3], [0.1, 1.3]];
-  for (const [x, z] of floor) put(solid(ball, CORAL), 0, [x, 0.05, z, 1]);
+  for (const [x, z] of floor) put(solid(ball, BLUE), 0, [x, 0.05, z, 1]);
   for (const [x, y, z] of [[-1.85, 1.95, -1.68], [-0.35, 1.95, -1.68], [-0.35, 0.95, -1.68], [1.25, 0.62, -0.99], [2.15, 0.62, -0.99]]) put(solid(ball, INK), 0, [x, y, z, 1]);
   for (const i of [2, 4, 5]) {
     const [x, z] = floor[i];
     line([-0.7, 1.35, 1.85], [x, 0.05, z], '#8f958b', 0, 0, 1, 0, 0);
-    line([0.9, 1.35, 1.85], [x, 0.05, z], CORAL, 0, 0, 1, 0, 0);
+    line([0.9, 1.35, 1.85], [x, 0.05, z], BLUE, 0, 0, 1, 0, 0);
   }
-  const sheet = cube(4.5, 0.02, 2.5, LIME, 0.75);
+  const sheet = cube(4.5, 0.02, 2.5, RED, 0.75);
   put(sheet, 0, 0, 0, [0, 0.02, 0.25, 1]);
   line([0.1, 1.35, 1.85], [0.3, 0.05, 0.1], INK, 0, 0, 0, 0, 1);
-  const chair = new THREE.Group(), add = (w, h, d, x, y, z) => { const m = cube(w, h, d, CORAL); m.position.set(x, y, z); chair.add(m); };
+  const chair = new THREE.Group(), add = (w, h, d, x, y, z) => { const m = cube(w, h, d, BLUE); m.position.set(x, y, z); chair.add(m); };
   add(0.72, 0.09, 0.7, 0, 0.5, 0);
   add(0.72, 0.75, 0.09, 0, 0.92, -0.31);
   for (const x of [-0.3, 0.3]) for (const z of [-0.29, 0.29]) add(0.07, 0.48, 0.07, x, 0.24, z);
@@ -140,19 +140,19 @@ function ar() {
 function agent() {
   put(cube(6.6, 0.1, 3.8, PAPER), [0.2, -0.05, 0, 1]);
   put(cube(1.3, 1, 1.3, INK), [0, 0.5, 0, 1]);
-  put(cube(1.34, 0.1, 1.34, LIME), [0, 1.05, 0, 1], [0, 1.05, 0, 1.12], [0, 1.05, 0, 1], [0, 1.05, 0, 1.12], [0, 1.05, 0, 1]);
+  put(cube(1.34, 0.1, 1.34, RED), [0, 1.05, 0, 1], [0, 1.05, 0, 1.12], [0, 1.05, 0, 1], [0, 1.05, 0, 1.12], [0, 1.05, 0, 1]);
   put(words('Model'), [0, 1.6, 0, 1]);
   put(cube(0.9, 0.5, 0.9, SOFT), [-2.5, 0.25, 0.3, 1]);
   put(words('You'), [-2.5, 0.85, 0.3, 1]);
   const tools = [['Search', -1.4], ['Timetable', 0], ['Calendar', 1.4]];
   tools.forEach(([name, z], i) => {
-    put(cube(0.62, 0.42, 0.62, i === 1 ? CORAL : SOFT), [1.85, 0.21, z, 1], [1.85, 0.21, z, 1], [1.85, 0.21, z, i === 1 ? 1.2 : 1], [1.85, 0.21, z, 1]);
+    put(cube(0.62, 0.42, 0.62, i === 1 ? BLUE : SOFT), [1.85, 0.21, z, 1], [1.85, 0.21, z, 1], [1.85, 0.21, z, i === 1 ? 1.2 : 1], [1.85, 0.21, z, 1]);
     put(words(name, 0.25), [2.75, 0.25, z, 1]);
   });
   line([-2.05, 0.06, 0.3], [-0.65, 0.06, 0.1], INK, 1);
   for (const [, z] of tools) line([0.65, 0.06, z * 0.25], [1.55, 0.06, z], INK, 1);
   // The message that travels.
-  put(solid(new THREE.SphereGeometry(0.17, 32, 24), LIME), [-1.3, 0.3, 0.2, 1], [0.9, 0.3, 0, 1], [1.85, 0.95, 0, 0.9], [0.9, 0.3, 0, 1], [-1.3, 0.3, 0.2, 1.2]);
+  put(solid(new THREE.SphereGeometry(0.17, 32, 24), RED), [-1.3, 0.3, 0.2, 1], [0.9, 0.3, 0, 1], [1.85, 0.95, 0, 0.9], [0.9, 0.3, 0, 1], [-1.3, 0.3, 0.2, 1.2]);
   const gate = new THREE.Group();
   for (const z of [-0.35, 0.35]) { const post = cube(0.08, 0.8, 0.08, INK); post.position.set(0, 0.4, z); gate.add(post); }
   const bar = cube(0.08, 0.08, 0.78, INK);
@@ -174,16 +174,16 @@ function notes() {
     const near = i < 3, card = new THREE.Group(), color = '#ffffff';
     card.add(cube(0.72, 0.46, 0.05, color));
     for (const k of [0, 1, 2]) { const row = cube(k === 2 ? 0.3 : 0.5, 0.035, 0.01, INK); row.position.set(k === 2 ? -0.1 : 0, 0.11 - k * 0.11, 0.03); card.add(row); }
-    const frame = cube(0.8, 0.54, 0.03, LIME);
+    const frame = cube(0.8, 0.54, 0.03, RED);
     put(card, [-1.2 + (i % 4) * 0.8, 1.45 - Math.floor(i / 4) * 0.62, 0, 1], [x, y, z, 0.8], [x, y, z, 0.8], [x, y, z, near ? 1 : 0.6], near ? [-0.85 + i * 0.85, 0.42, 1.1, 1] : [x, y, z, 0.35]);
     if (near) put(frame, 0, 0, 0, [x, y, z - 0.03, 1], [-0.85 + i * 0.85, 0.42, 1.07, 1]);
     put(words(name, 0.2), 0, [x, y - 0.32, z, 1], [x, y - 0.32, z, 1], near ? [x, y - 0.4, z, 1] : 0, 0);
     if (near) line([-1.55, 1.2, 0.2], [x, y, z], INK, 0, 0, 0, 1, 0);
   });
-  put(solid(new THREE.SphereGeometry(0.14, 32, 24), CORAL), 0, 0, [-1.55, 1.2, 0.2, 1], [-1.55, 1.2, 0.2, 1], [-1.9, 0.4, 1.1, 1]);
+  put(solid(new THREE.SphereGeometry(0.14, 32, 24), BLUE), 0, 0, [-1.55, 1.2, 0.2, 1], [-1.55, 1.2, 0.2, 1], [-1.9, 0.4, 1.1, 1]);
   put(words('When do you close?', 0.24), 0, 0, [-1.3, 2.4, 0.05, 1], [-1.3, 2.4, 0.05, 1], [-1.9, 0.8, 1.1, 0.9]);
   put(cube(0.9, 0.9, 0.9, INK), 0, 0, 0, 0, [0, 0.45, -0.1, 1]);
-  put(cube(0.94, 0.1, 0.94, LIME), 0, 0, 0, 0, [0, 0.95, -0.1, 1]);
+  put(cube(0.94, 0.1, 0.94, RED), 0, 0, 0, 0, [0, 0.95, -0.1, 1]);
   put(words('At 18. Last entry at 17.', 0.3), 0, 0, 0, 0, [0, 1.75, -0.1, 1]);
 }
 
@@ -241,6 +241,6 @@ if (renderer) {
   }).observe(box);
   new IntersectionObserver(([entry]) => { seen = entry.isIntersecting; ask(); }).observe(box);
   build();
-  document.fonts.load('700 64px Montserrat').then(() => { build(); ask(); }); // draw the labels again with the right letters
+  document.fonts.load('700 64px Plus Jakarta Sans').then(() => { build(); ask(); }); // draw the labels again with the right letters
 }
 show();

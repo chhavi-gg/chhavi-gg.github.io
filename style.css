@@ -1,19 +1,19 @@
-:root { --ink: #0d0d0d; --lime: #c8ff2e; --dark: #171716; --side: clamp(20px, 4.5vw, 72px); }
+:root { --ink: #101b33; --pale: #fde8e8; --panel: #f5f6f8; --side: clamp(20px, 4.5vw, 72px); }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; color: var(--ink); font: 18px/1.5 Montserrat, system-ui, sans-serif; background: linear-gradient(#0000000b 1px, transparent 1px) 0 0/50px 50px, linear-gradient(90deg, #0000000b 1px, transparent 1px) 0 0/50px 50px, #f3f3f1; }
+body { margin: 0; color: var(--ink); font: 18px/1.5 Plus Jakarta Sans, system-ui, sans-serif; background: #fff; }
 header { display: flex; justify-content: space-between; align-items: center; padding: 22px var(--side) 0; }
 .name { margin: 0; font-weight: 700; }
 nav { display: flex; gap: clamp(14px, 3vw, 32px); }
 a { color: inherit; text-underline-offset: .2em; }
 nav a { padding: 10px 0; font-weight: 500; }
 main { padding: 0 var(--side); }
-h1 { margin: clamp(24px, 4vh, 48px) 0 clamp(22px, 3.6vh, 40px); max-width: 17ch; font-size: clamp(2.5rem, 6.5vw, 6rem); line-height: 1.06; letter-spacing: -.05em; font-weight: 400; text-wrap: balance; }
-h2 { margin: 0 0 32px; font-size: clamp(2rem, 4.4vw, 3.9rem); line-height: 1.1; letter-spacing: -.045em; font-weight: 400; }
-em { font-weight: 800; }
-mark { background: var(--lime); color: inherit; padding: 0 .1em; }
+h1 { margin: clamp(24px, 4vh, 48px) 0 clamp(22px, 3.6vh, 40px); max-width: 17ch; font-size: clamp(2.5rem, 6.5vw, 6rem); line-height: 1.06; letter-spacing: -.03em; font-weight: 800; text-wrap: balance; }
+h2 { margin: 0 0 32px; font-size: clamp(2rem, 4.4vw, 3.9rem); line-height: 1.1; letter-spacing: -.03em; font-weight: 800; }
+em { font-style: normal; }
+mark { background: none; color: #d92323; }
 
-.floor { position: relative; height: clamp(380px, 62vh, 680px); border-radius: 20px; overflow: hidden; background: var(--dark); color: #fff; }
+.floor { position: relative; height: clamp(380px, 62vh, 680px); border: 1px solid #cdd3dc; border-radius: 20px; overflow: hidden; background: var(--panel); }
 .floor canvas { display: block; width: 100%; height: 100%; cursor: crosshair; touch-action: pan-y; }
 .floor p { position: absolute; left: 24px; top: 20px; margin: 0; padding-right: 24px; pointer-events: none; font-weight: 500; }
 .floor.none { display: none; }
@@ -22,35 +22,35 @@ section { padding-top: clamp(72px, 12vh, 140px); }
 ul { list-style: none; margin: 0; padding: 0; }
 .demos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 36px 24px; }
 .demos a { display: block; text-decoration: none; }
-.demos img { display: block; width: 100%; height: auto; border: 2px solid var(--ink); }
+.demos img { display: block; width: 100%; height: auto; border: 1px solid #cdd3dc; border-radius: 12px; }
 .demos b { display: inline-block; margin-top: 14px; font-size: 1.3rem; letter-spacing: -.02em; }
-.demos a:hover b { background: var(--lime); }
+.demos a:hover b { color: #d92323; }
 .paths { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 480px), 1fr)); gap: 24px; }
-.paths a { display: block; border: 2px solid var(--ink); }
-.paths a:hover { outline: 5px solid var(--lime); }
+.paths a { display: block; border: 1px solid #cdd3dc; border-radius: 12px; overflow: hidden; }
+.paths a:hover { outline: 2px solid #d92323; }
 .paths img { display: block; width: 100%; height: auto; }
 
-button { font: inherit; font-weight: 700; padding: 12px 20px; border: 2px solid var(--ink); background: #fff; color: inherit; cursor: pointer; }
+button { font: inherit; font-weight: 700; padding: 12px 20px; border: 1px solid #cdd3dc; border-radius: 10px; background: #fff; color: inherit; cursor: pointer; }
 #which { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
-#which button:hover { background: #eee; }
-#which [aria-pressed=true] { background: var(--ink); color: #fff; }
+#which button:hover { background: #f5f6f8; }
+#which [aria-pressed=true] { background: #d92323; border-color: #d92323; color: #fff; }
 .story { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(24px, 3vw, 48px); align-items: center; }
-#scene { height: clamp(320px, 60vh, 600px); border: 2px solid var(--ink); background: #fff; }
+#scene { height: clamp(320px, 60vh, 600px); border: 1px solid #cdd3dc; border-radius: 16px; overflow: hidden; background: #fff; }
 #scene canvas { display: block; width: 100%; height: 100%; }
 #scene.none { display: none; }
 #steps { margin: 0; padding: 0; list-style: none; counter-reset: step; }
 #steps li { counter-increment: step; }
 #steps button { display: flex; align-items: center; gap: 14px; width: 100%; padding: 8px 0; border: 0; background: none; text-align: left; font-size: 1.15rem; }
-#steps button::before { content: counter(step); flex: none; display: grid; place-items: center; width: 36px; height: 36px; border: 2px solid var(--ink); border-radius: 50%; background: #fff; font-size: 1rem; }
-#steps button:hover::before, #steps [aria-current]::before { background: var(--lime); }
+#steps button::before { content: counter(step); flex: none; display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid #cdd3dc; border-radius: 50%; background: #fff; font-size: 1rem; }
+#steps button:hover::before, #steps [aria-current]::before { background: var(--pale); }
 #steps p { display: none; margin: 0 0 10px 50px; max-width: 44ch; }
 #steps [aria-current] + p { display: block; min-height: 4.5em; }
 .go { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 18px; }
-.go button { background: var(--lime); }
+.go button { background: #d92323; color: #fff; border-color: #d92323; }
 .go a { font-weight: 500; }
 @media (max-width: 860px) { .story { grid-template-columns: minmax(0, 1fr); } #scene { height: 320px; } }
 
-footer { margin-top: clamp(72px, 12vh, 140px); padding: 48px var(--side); background: var(--dark); color: #fff; font-size: 1.15rem; }
+footer { margin-top: clamp(72px, 12vh, 140px); padding: 48px var(--side); border-top: 1px solid #cdd3dc; font-size: 1.15rem; }
 footer p { margin: 0 0 18px; max-width: 60ch; }
 footer p:last-child { display: flex; flex-wrap: wrap; gap: 10px 28px; margin: 0; }
 :focus-visible { outline: 4px solid #4c7dff; outline-offset: 3px; }

@@ -10,7 +10,7 @@ const PROJECTS = [
   ['Agent Memory Lab', 'memory', '/agent-memory-lab/'],
   ['Prompt Injection Lab', 'injection', '/prompt-injection-lab/'],
 ];
-const LIME = 0xc8ff2e, DARK = 0x171716, W = 1.7, H = 1.2;
+const RED = 0xd92323, PAGE = 0xf5f6f8, W = 1.7, H = 1.2;
 const box = document.querySelector('#floor'), canvas = box.querySelector('canvas');
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -21,7 +21,7 @@ if (renderer) start();
 function start() {
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
   const scene = new THREE.Scene();
-  scene.background = new THREE.Color(DARK);
+  scene.background = new THREE.Color(PAGE);
   const camera = new THREE.PerspectiveCamera(42, 1, .1, 60);
   let queued = false, onScreen = true, last = 0;
 
@@ -45,7 +45,7 @@ function start() {
     fragmentShader: `varying float glow, fade;
       void main() {
         if (length(gl_PointCoord - .5) > .5) discard;
-        gl_FragColor = vec4(mix(vec3(.42), vec3(.784, 1., .18), min(glow, 1.)), fade);
+        gl_FragColor = vec4(mix(vec3(.76), vec3(.85, .137, .137), min(glow, 1.)), fade);
       }`,
   });
   const floor = new THREE.BufferGeometry();
@@ -55,9 +55,9 @@ function start() {
   scene.add(points);
 
   // The target: four corners, as in an AR viewer.
-  const target = new THREE.Group(), lime = new THREE.MeshBasicMaterial({ color: LIME });
+  const target = new THREE.Group(), red = new THREE.MeshBasicMaterial({ color: RED });
   for (const [x, z] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) {
-    const across = new THREE.Mesh(new THREE.BoxGeometry(.26, .012, .045), lime), along = new THREE.Mesh(new THREE.BoxGeometry(.045, .012, .26), lime);
+    const across = new THREE.Mesh(new THREE.BoxGeometry(.26, .012, .045), red), along = new THREE.Mesh(new THREE.BoxGeometry(.045, .012, .26), red);
     across.position.set(x * (.45 - .107), 0, z * .45);
     along.position.set(x * .45, 0, z * (.45 - .107));
     target.add(across, along);
@@ -73,18 +73,18 @@ function start() {
     const draw = () => {
       pen.fillStyle = '#fff'; pen.fillRect(0, 0, 1020, 720);
       if (picture.complete && picture.naturalWidth) pen.drawImage(picture, 14, 14, 992, 558);
-      pen.fillStyle = '#0d0d0d'; pen.font = '700 74px Montserrat, sans-serif'; pen.textBaseline = 'middle';
+      pen.fillStyle = '#101b33'; pen.font = '700 74px Plus Jakarta Sans, sans-serif'; pen.textBaseline = 'middle';
       pen.fillText(title, 40, 650, 940);
       texture.needsUpdate = true; ask();
     };
     picture.onload = draw; picture.src = `img/${image}.jpg`;
-    document.fonts.load('700 74px Montserrat').then(draw);
+    document.fonts.load('700 74px Plus Jakarta Sans').then(draw);
     draw();
     const card = new THREE.Group(), mesh = new THREE.Mesh(new THREE.PlaneGeometry(W, H), new THREE.MeshBasicMaterial({ map: texture, side: THREE.DoubleSide, toneMapped: false }));
     mesh.position.y = H / 2 + .05;
-    const edge = new THREE.Mesh(new THREE.PlaneGeometry(W + .09, H + .09), lime);
+    const edge = new THREE.Mesh(new THREE.PlaneGeometry(W + .09, H + .09), red);
     edge.position.set(0, H / 2 + .05, -.012); edge.visible = false;
-    const foot = new THREE.Mesh(new THREE.BoxGeometry(W, .02, .06), lime);
+    const foot = new THREE.Mesh(new THREE.BoxGeometry(W, .02, .06), red);
     card.add(mesh, edge, foot);
     card.visible = false;
     Object.assign(card.userData, { link, edge, mesh, grow: 0 });
