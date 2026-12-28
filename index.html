@@ -3,134 +3,103 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chhavi Garg: AI and XR projects you can try</title>
-<meta name="description" content="AR, VR and AI projects that open in your browser, and step-by-step paths to build your own.">
-<meta property="og:title" content="Chhavi Garg: AI and XR projects you can try">
-<meta property="og:image" content="https://chhavi-gg.github.io/img/ten-gemini-projects.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23d92323'/%3E%3Cpath d='M21 11a7 7 0 1 0 0 10' fill='none' stroke='%23ffffff' stroke-width='4'/%3E%3C/svg%3E">
+<title>Chhavi Garg</title>
+<meta name="description" content="I explain AI, cloud and XR in plain words, and build things you can try.">
+<meta property="og:title" content="Chhavi Garg">
+<meta property="og:description" content="I explain AI, cloud and XR in plain words, and build things you can try.">
+<meta property="og:image" content="https://chhavi-gg.github.io/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg fill='%23dc2626'%3E%3Ccircle cx='6' cy='25' r='2'/%3E%3Ccircle cx='14' cy='17' r='4'/%3E%3Ccircle cx='24' cy='9' r='7'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js"}}</script>
-<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js">
-<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.core.js">
-<script type="module" src="floor.js"></script>
-<script type="module" src="stories.js"></script>
+<script src="page.js" defer></script>
 </head>
 <body>
-<header>
-  <p class="name">Chhavi Garg</p>
-  <nav><a href="#learn">Learn</a><a href="#try">Try</a><a href="#how">See how</a><a href="https://github.com/chhavi-gg">GitHub</a></nav>
-</header>
-
+<svg class="dots top" viewBox="0 0 620 560" width="620" height="560" aria-hidden="true"><circle cx="65" cy="13" r="0.6"/><circle cx="91" cy="13" r="1.1"/><circle cx="117" cy="13" r="1.6"/><circle cx="143" cy="13" r="2.1"/><circle cx="169" cy="13" r="2.5"/><circle cx="195" cy="13" r="3"/><circle cx="221" cy="13" r="3.5"/><circle cx="247" cy="13" r="4"/><circle cx="273" cy="13" r="4.4"/><circle cx="299" cy="13" r="4.9"/><circle cx="325" cy="13" r="5.4"/><circle cx="351" cy="13" r="5.9"/><circle cx="377" cy="13" r="6.3"/><circle cx="403" cy="13" r="6.8"/><circle cx="429" cy="13" r="7.3"/><circle cx="455" cy="13" r="7.8"/><circle cx="481" cy="13" r="8.2"/><circle cx="507" cy="13" r="8.7"/><circle cx="533" cy="13" r="9.2"/><circle cx="559" cy="13" r="9.7"/><circle cx="585" cy="13" r="10.1"/><circle cx="611" cy="13" r="10.6"/><circle cx="91" cy="39" r="0.7"/><circle cx="117" cy="39" r="1.2"/><circle cx="143" cy="39" r="1.6"/><circle cx="169" cy="39" r="2.1"/><circle cx="195" cy="39" r="2.6"/><circle cx="221" cy="39" r="3.1"/><circle cx="247" cy="39" r="3.5"/><circle cx="273" cy="39" r="4"/><circle cx="299" cy="39" r="4.5"/><circle cx="325" cy="39" r="5"/><circle cx="351" cy="39" r="5.4"/><circle cx="377" cy="39" r="5.9"/><circle cx="403" cy="39" r="6.4"/><circle cx="429" cy="39" r="6.9"/><circle cx="455" cy="39" r="7.3"/><circle cx="481" cy="39" r="7.8"/><circle cx="507" cy="39" r="8.3"/><circle cx="533" cy="39" r="8.8"/><circle cx="559" cy="39" r="9.2"/><circle cx="585" cy="39" r="9.7"/><circle cx="611" cy="39" r="10.2"/><circle cx="117" cy="65" r="0.8"/><circle cx="143" cy="65" r="1.2"/><circle cx="169" cy="65" r="1.7"/><circle cx="195" cy="65" r="2.2"/><circle cx="221" cy="65" r="2.7"/><circle cx="247" cy="65" r="3.1"/><circle cx="273" cy="65" r="3.6"/><circle cx="299" cy="65" r="4.1"/><circle cx="325" cy="65" r="4.5"/><circle cx="351" cy="65" r="5"/><circle cx="377" cy="65" r="5.5"/><circle cx="403" cy="65" r="6"/><circle cx="429" cy="65" r="6.4"/><circle cx="455" cy="65" r="6.9"/><circle cx="481" cy="65" r="7.4"/><circle cx="507" cy="65" r="7.9"/><circle cx="533" cy="65" r="8.3"/><circle cx="559" cy="65" r="8.8"/><circle cx="585" cy="65" r="9.3"/><circle cx="611" cy="65" r="9.8"/><circle cx="143" cy="91" r="0.8"/><circle cx="169" cy="91" r="1.3"/><circle cx="195" cy="91" r="1.8"/><circle cx="221" cy="91" r="2.2"/><circle cx="247" cy="91" r="2.7"/><circle cx="273" cy="91" r="3.2"/><circle cx="299" cy="91" r="3.7"/><circle cx="325" cy="91" r="4.1"/><circle cx="351" cy="91" r="4.6"/><circle cx="377" cy="91" r="5.1"/><circle cx="403" cy="91" r="5.6"/><circle cx="429" cy="91" r="6"/><circle cx="455" cy="91" r="6.5"/><circle cx="481" cy="91" r="7"/><circle cx="507" cy="91" r="7.4"/><circle cx="533" cy="91" r="7.9"/><circle cx="559" cy="91" r="8.4"/><circle cx="585" cy="91" r="8.9"/><circle cx="611" cy="91" r="9.3"/><circle cx="169" cy="117" r="0.9"/><circle cx="195" cy="117" r="1.3"/><circle cx="221" cy="117" r="1.8"/><circle cx="247" cy="117" r="2.3"/><circle cx="273" cy="117" r="2.8"/><circle cx="299" cy="117" r="3.2"/><circle cx="325" cy="117" r="3.7"/><circle cx="351" cy="117" r="4.2"/><circle cx="377" cy="117" r="4.7"/><circle cx="403" cy="117" r="5.1"/><circle cx="429" cy="117" r="5.6"/><circle cx="455" cy="117" r="6.1"/><circle cx="481" cy="117" r="6.6"/><circle cx="507" cy="117" r="7"/><circle cx="533" cy="117" r="7.5"/><circle cx="559" cy="117" r="8"/><circle cx="585" cy="117" r="8.5"/><circle cx="611" cy="117" r="8.9"/><circle cx="195" cy="143" r="0.9"/><circle cx="221" cy="143" r="1.4"/><circle cx="247" cy="143" r="1.9"/><circle cx="273" cy="143" r="2.3"/><circle cx="299" cy="143" r="2.8"/><circle cx="325" cy="143" r="3.3"/><circle cx="351" cy="143" r="3.8"/><circle cx="377" cy="143" r="4.2"/><circle cx="403" cy="143" r="4.7"/><circle cx="429" cy="143" r="5.2"/><circle cx="455" cy="143" r="5.7"/><circle cx="481" cy="143" r="6.1"/><circle cx="507" cy="143" r="6.6"/><circle cx="533" cy="143" r="7.1"/><circle cx="559" cy="143" r="7.6"/><circle cx="585" cy="143" r="8"/><circle cx="611" cy="143" r="8.5"/><circle cx="195" cy="169" r="0.5"/><circle cx="221" cy="169" r="1"/><circle cx="247" cy="169" r="1.4"/><circle cx="273" cy="169" r="1.9"/><circle cx="299" cy="169" r="2.4"/><circle cx="325" cy="169" r="2.9"/><circle cx="351" cy="169" r="3.3"/><circle cx="377" cy="169" r="3.8"/><circle cx="403" cy="169" r="4.3"/><circle cx="429" cy="169" r="4.8"/><circle cx="455" cy="169" r="5.2"/><circle cx="481" cy="169" r="5.7"/><circle cx="507" cy="169" r="6.2"/><circle cx="533" cy="169" r="6.7"/><circle cx="559" cy="169" r="7.1"/><circle cx="585" cy="169" r="7.6"/><circle cx="611" cy="169" r="8.1"/><circle cx="221" cy="195" r="0.6"/><circle cx="247" cy="195" r="1"/><circle cx="273" cy="195" r="1.5"/><circle cx="299" cy="195" r="2"/><circle cx="325" cy="195" r="2.4"/><circle cx="351" cy="195" r="2.9"/><circle cx="377" cy="195" r="3.4"/><circle cx="403" cy="195" r="3.9"/><circle cx="429" cy="195" r="4.3"/><circle cx="455" cy="195" r="4.8"/><circle cx="481" cy="195" r="5.3"/><circle cx="507" cy="195" r="5.8"/><circle cx="533" cy="195" r="6.2"/><circle cx="559" cy="195" r="6.7"/><circle cx="585" cy="195" r="7.2"/><circle cx="611" cy="195" r="7.7"/><circle cx="247" cy="221" r="0.6"/><circle cx="273" cy="221" r="1.1"/><circle cx="299" cy="221" r="1.6"/><circle cx="325" cy="221" r="2"/><circle cx="351" cy="221" r="2.5"/><circle cx="377" cy="221" r="3"/><circle cx="403" cy="221" r="3.5"/><circle cx="429" cy="221" r="3.9"/><circle cx="455" cy="221" r="4.4"/><circle cx="481" cy="221" r="4.9"/><circle cx="507" cy="221" r="5.3"/><circle cx="533" cy="221" r="5.8"/><circle cx="559" cy="221" r="6.3"/><circle cx="585" cy="221" r="6.8"/><circle cx="611" cy="221" r="7.2"/><circle cx="273" cy="247" r="0.7"/><circle cx="299" cy="247" r="1.1"/><circle cx="325" cy="247" r="1.6"/><circle cx="351" cy="247" r="2.1"/><circle cx="377" cy="247" r="2.6"/><circle cx="403" cy="247" r="3"/><circle cx="429" cy="247" r="3.5"/><circle cx="455" cy="247" r="4"/><circle cx="481" cy="247" r="4.5"/><circle cx="507" cy="247" r="4.9"/><circle cx="533" cy="247" r="5.4"/><circle cx="559" cy="247" r="5.9"/><circle cx="585" cy="247" r="6.4"/><circle cx="611" cy="247" r="6.8"/><circle cx="299" cy="273" r="0.7"/><circle cx="325" cy="273" r="1.2"/><circle cx="351" cy="273" r="1.7"/><circle cx="377" cy="273" r="2.1"/><circle cx="403" cy="273" r="2.6"/><circle cx="429" cy="273" r="3.1"/><circle cx="455" cy="273" r="3.6"/><circle cx="481" cy="273" r="4"/><circle cx="507" cy="273" r="4.5"/><circle cx="533" cy="273" r="5"/><circle cx="559" cy="273" r="5.5"/><circle cx="585" cy="273" r="5.9"/><circle cx="611" cy="273" r="6.4"/><circle cx="325" cy="299" r="0.8"/><circle cx="351" cy="299" r="1.2"/><circle cx="377" cy="299" r="1.7"/><circle cx="403" cy="299" r="2.2"/><circle cx="429" cy="299" r="2.7"/><circle cx="455" cy="299" r="3.1"/><circle cx="481" cy="299" r="3.6"/><circle cx="507" cy="299" r="4.1"/><circle cx="533" cy="299" r="4.6"/><circle cx="559" cy="299" r="5"/><circle cx="585" cy="299" r="5.5"/><circle cx="611" cy="299" r="6"/><circle cx="351" cy="325" r="0.8"/><circle cx="377" cy="325" r="1.3"/><circle cx="403" cy="325" r="1.8"/><circle cx="429" cy="325" r="2.2"/><circle cx="455" cy="325" r="2.7"/><circle cx="481" cy="325" r="3.2"/><circle cx="507" cy="325" r="3.7"/><circle cx="533" cy="325" r="4.1"/><circle cx="559" cy="325" r="4.6"/><circle cx="585" cy="325" r="5.1"/><circle cx="611" cy="325" r="5.6"/><circle cx="377" cy="351" r="0.9"/><circle cx="403" cy="351" r="1.4"/><circle cx="429" cy="351" r="1.8"/><circle cx="455" cy="351" r="2.3"/><circle cx="481" cy="351" r="2.8"/><circle cx="507" cy="351" r="3.2"/><circle cx="533" cy="351" r="3.7"/><circle cx="559" cy="351" r="4.2"/><circle cx="585" cy="351" r="4.7"/><circle cx="611" cy="351" r="5.1"/><circle cx="377" cy="377" r="0.5"/><circle cx="403" cy="377" r="0.9"/><circle cx="429" cy="377" r="1.4"/><circle cx="455" cy="377" r="1.9"/><circle cx="481" cy="377" r="2.4"/><circle cx="507" cy="377" r="2.8"/><circle cx="533" cy="377" r="3.3"/><circle cx="559" cy="377" r="3.8"/><circle cx="585" cy="377" r="4.3"/><circle cx="611" cy="377" r="4.7"/><circle cx="403" cy="403" r="0.5"/><circle cx="429" cy="403" r="1"/><circle cx="455" cy="403" r="1.5"/><circle cx="481" cy="403" r="1.9"/><circle cx="507" cy="403" r="2.4"/><circle cx="533" cy="403" r="2.9"/><circle cx="559" cy="403" r="3.4"/><circle cx="585" cy="403" r="3.8"/><circle cx="611" cy="403" r="4.3"/><circle cx="429" cy="429" r="0.6"/><circle cx="455" cy="429" r="1"/><circle cx="481" cy="429" r="1.5"/><circle cx="507" cy="429" r="2"/><circle cx="533" cy="429" r="2.5"/><circle cx="559" cy="429" r="2.9"/><circle cx="585" cy="429" r="3.4"/><circle cx="611" cy="429" r="3.9"/><circle cx="455" cy="455" r="0.6"/><circle cx="481" cy="455" r="1.1"/><circle cx="507" cy="455" r="1.6"/><circle cx="533" cy="455" r="2"/><circle cx="559" cy="455" r="2.5"/><circle cx="585" cy="455" r="3"/><circle cx="611" cy="455" r="3.5"/><circle cx="481" cy="481" r="0.7"/><circle cx="507" cy="481" r="1.1"/><circle cx="533" cy="481" r="1.6"/><circle cx="559" cy="481" r="2.1"/><circle cx="585" cy="481" r="2.6"/><circle cx="611" cy="481" r="3"/><circle cx="507" cy="507" r="0.7"/><circle cx="533" cy="507" r="1.2"/><circle cx="559" cy="507" r="1.7"/><circle cx="585" cy="507" r="2.2"/><circle cx="611" cy="507" r="2.6"/><circle cx="533" cy="533" r="0.8"/><circle cx="559" cy="533" r="1.3"/><circle cx="585" cy="533" r="1.7"/><circle cx="611" cy="533" r="2.2"/><circle cx="559" cy="559" r="0.8"/><circle cx="585" cy="559" r="1.3"/><circle cx="611" cy="559" r="1.8"/></svg>
+<header><b>Chhavi Garg</b><nav><a href="#read">Read</a><a href="#try">Try</a><a href="#learn">Learn</a><a href="#hello">Say hello</a></nav></header>
 <main>
-  <h1>I build with <em>AI</em> and <em>XR</em>, and show you <mark>how</mark></h1>
+  <h1>I'm Chhavi <img class="me" src="img/me.webp" width="220" height="220" alt=""> I explain AI, cloud and XR in plain words, and build things <a class="pill" href="/cyber-attack-globe/"><img src="img/try-globe.webp" width="1400" height="788" alt="a cyberattack globe"></a> <a class="pill" href="/ar-portal-worlds/"><img src="img/try-door.webp" width="670" height="482" alt="a door to another world"></a> you can try.</h1>
 
-  <section id="learn">
-    <h2>What do you want to <mark>learn</mark>?</h2>
-    <ul class="demos three">
-      <li><a href="#ai"><img src="img/agentic-ai-learning-path.jpg" alt="" width="1200" height="675"><b>AI</b></a>Build a helper that reads, answers and gets things done</li>
-      <li><a href="#cloud"><img src="img/cloud-learning-path.jpg" alt="" width="1200" height="675"><b>Cloud</b></a>Put an app online, and know what it costs</li>
-      <li><a href="#xr"><img src="img/xr-developer-roadmap.jpg" alt="" width="1200" height="675"><b>AR and VR</b></a>Make 3D that people can step into</li>
-    </ul>
-    <h3>Not sure? Start from who you are</h3>
-    <div class="who">
-      <div><h4>I'm a student</h4><ol>
-        <li><a href="/python-for-ai-step-by-step/">Learn to read Python</a>, in your browser</li>
-        <li><a href="https://github.com/chhavi-gg/ten-gemini-projects">Build one small AI tool</a></li>
-        <li>Change it, then put your own version on GitHub</li></ol></div>
-      <div><h4>I'm working</h4><ol>
-        <li><a href="https://github.com/chhavi-gg/agent-from-scratch">See what an AI agent really is</a></li>
-        <li><a href="https://github.com/chhavi-gg/rag-with-sources">Get answers from your own documents</a></li>
-        <li><a href="https://github.com/chhavi-gg/cloud-ai-certifications">Decide if a certificate is worth it</a></li></ol></div>
-      <div><h4>I'm not technical</h4><ol>
-        <li><a href="/ai-from-scratch/">Play with four small AIs</a></li>
-        <li><a href="/prompt-injection-lab/">See how an AI gets tricked</a></li>
-        <li><a href="/ar-furniture-configurator/">Put a chair in your room with AR</a></li></ol></div>
+  <section id="read">
+    <h2>Read the questions people are too shy to ask.</h2>
+    <div class="covers">
+      <a href="https://medium.com/@chhavigg"><img src="img/read-medium.webp" width="1022" height="575" alt="You explained it three times. Why don’t they get it?"><span><i style="--i:url(img/medium.svg)"></i>Medium</span></a>
+      <a href="https://dev.to/chhavigg"><img src="img/read-devto.webp" width="1200" height="504" alt="ChatGPT, GPT, OpenAI. Which one are you using?"><span><i style="--i:url(img/devdotto.svg)"></i>dev.to</span></a>
+      <a href="https://chhavigg.hashnode.dev"><img src="img/read-hashnode.webp" width="820" height="461" alt="You gave your AI 50 tools. Why did it get worse?"><span><i style="--i:url(img/hashnode.svg)"></i>Hashnode</span></a>
+      <a href="https://builder.aws.com/community/@chhavigg"><img src="img/read-aws.webp" width="820" height="461" alt="It was perfect in the demo. Why does it fail for real users?"><span><i style="--i:url(img/amazonaws.svg)"></i>AWS Builder Center</span></a>
+      <a href="https://www.linkedin.com/in/chhavigg"><img src="img/read-linkedin.webp" width="820" height="461" alt="You have the certificates. Why is nobody calling?"><span><i style="--i:url(img/linkedin.svg)"></i>LinkedIn</span></a>
     </div>
-  </section>
-
-  <section id="place">
-    <h2>Place a project on the <mark>floor</mark></h2>
-  <div class="floor" id="floor">
-    <canvas aria-label="A floor of dots where project cards can be placed. The same projects are listed below." role="img"></canvas>
-    <p id="hint">Click the floor to place a project. Click a project to open it.</p>
-  </div>
-  </section>
-
-  <section id="ai">
-    <h2>Learn <mark>AI</mark></h2>
-    <p class="what">An AI agent is a chatbot with tools and a goal. You start by reading simple Python and end with a helper you have tested.</p>
-    <ul class="demos">
-      <li><a href="https://github.com/chhavi-gg/agentic-ai-learning-path"><img src="img/agentic-ai-learning-path.jpg" alt="" width="1200" height="675" loading="lazy"><b>Start here: the AI guide</b></a>Roadmap, project ideas, jobs and free courses</li>
-      <li><a href="/python-for-ai-step-by-step/"><img src="img/python-for-ai-step-by-step.jpg" alt="" width="1200" height="675" loading="lazy"><b>Python for AI</b></a>How much Python do I need?</li>
-      <li><a href="https://github.com/chhavi-gg/ten-gemini-projects"><img src="img/ten-gemini-projects.jpg" alt="" width="1200" height="675" loading="lazy"><b>Ten Gemini projects</b></a>What can I build this weekend?</li>
-      <li><a href="https://github.com/chhavi-gg/ten-openai-projects"><img src="img/ten-openai-projects.jpg" alt="" width="1200" height="675" loading="lazy"><b>Ten OpenAI projects</b></a>The same, if you use OpenAI</li>
-      <li><a href="https://github.com/chhavi-gg/ten-claude-projects"><img src="img/ten-claude-projects.jpg" alt="" width="1200" height="675" loading="lazy"><b>Ten Claude projects</b></a>The same, if you use Claude</li>
-      <li><a href="https://github.com/chhavi-gg/ten-agent-projects"><img src="img/ten-agent-projects.jpg" alt="" width="1200" height="675" loading="lazy"><b>Ten agent projects</b></a>What can agents do at work?</li>
-    </ul>
-    <p class="more">Go deeper: <a href="https://github.com/chhavi-gg/agent-patterns">which design fits my problem</a>, <a href="https://github.com/chhavi-gg/mcp-server-starter">connect AI to my tools</a>, <a href="https://github.com/chhavi-gg/agent-evals">how do I know it works</a>.</p>
-  </section>
-
-  <section id="cloud">
-    <h2>Learn the <mark>cloud</mark></h2>
-    <p class="what">The cloud means renting computers instead of buying them. Pick one company, because what you learn carries over to the others.</p>
-    <ul class="demos">
-      <li><a href="https://github.com/chhavi-gg/cloud-learning-path"><img src="img/cloud-learning-path.jpg" alt="" width="1200" height="675" loading="lazy"><b>Start here: the cloud guide</b></a>Roadmap, costs, project ideas and jobs</li>
-      <li><a href="/cloud-service-finder/"><img src="img/cloud-service-finder.jpg" alt="" width="1200" height="675" loading="lazy"><b>Cloud Service Finder</b></a>What is this service called on another cloud?</li>
-      <li><a href="https://github.com/chhavi-gg/cloud-ai-certifications"><img src="img/cloud-ai-certifications.jpg" alt="" width="1200" height="675" loading="lazy"><b>Certificates</b></a>Which exam suits me, and do I need one?</li>
-      <li><a href="https://github.com/chhavi-gg/ten-aws-projects"><img src="img/ten-aws-projects.jpg" alt="" width="1200" height="675" loading="lazy"><b>Ten AWS projects</b></a>Try AWS with no account and no bill</li>
-      <li><a href="https://github.com/chhavi-gg/ten-azure-projects"><img src="img/ten-azure-projects.jpg" alt="" width="1200" height="675" loading="lazy"><b>Ten Azure projects</b></a>Try Azure with no account and no bill</li>
-      <li><a href="https://github.com/chhavi-gg/ten-google-cloud-projects"><img src="img/ten-google-cloud-projects.jpg" alt="" width="1200" height="675" loading="lazy"><b>Ten Google Cloud projects</b></a>Try Google Cloud with no account and no bill</li>
-    </ul>
-    <p class="more">Go deeper: <a href="https://github.com/chhavi-gg/one-app-three-clouds">how different are the three clouds</a>.</p>
-  </section>
-
-  <section id="xr">
-    <h2>Learn <mark>AR and VR</mark></h2>
-    <p class="what">AR adds things to your room. VR replaces the room. You can begin with a browser and no headset.</p>
-    <ul class="demos">
-      <li><a href="https://github.com/chhavi-gg/xr-developer-roadmap"><img src="img/xr-developer-roadmap.jpg" alt="" width="1200" height="675" loading="lazy"><b>Start here: the AR and VR guide</b></a>Roadmap, tools, project ideas and jobs</li>
-      <li><a href="/threejs-step-by-step/"><img src="img/threejs-step-by-step.jpg" alt="" width="1200" height="675" loading="lazy"><b>three.js, step by step</b></a>How do I make 3D on the web?</li>
-      <li><a href="/webxr-lessons/"><img src="img/webxr-lessons.jpg" alt="" width="1200" height="675" loading="lazy"><b>WebXR lessons</b></a>How do I make my first VR scene?</li>
-      <li><a href="/ten-webxr-projects/"><img src="img/ten-webxr-projects.jpg" alt="" width="1200" height="675" loading="lazy"><b>Ten WebXR projects</b></a>What do I build after the lessons?</li>
-      <li><a href="https://github.com/chhavi-gg/xr-ux-design-guide"><img src="img/xr-ux-design-guide.jpg" alt="" width="1200" height="675" loading="lazy"><b>XR design guide</b></a>How do I keep people comfortable?</li>
-      <li><a href="https://github.com/chhavi-gg/awesome-xr-toolkit"><img src="img/awesome-xr-toolkit.jpg" alt="" width="1200" height="675" loading="lazy"><b>XR toolkit</b></a>Which tool should I use, and is it free?</li>
-    </ul>
-    <p class="more">Go deeper: <a href="https://github.com/chhavi-gg/webar-starter">AR on a phone</a>, <a href="https://github.com/chhavi-gg/xr-math-visualized">the maths you need</a>.</p>
   </section>
 
   <section id="try">
-    <h2>Try something</h2>
-    <ul class="demos">
-      <li><a href="/ar-portal-worlds/"><img src="img/portal.jpg" alt="" width="768" height="432"><b>AR Portal Worlds</b></a>Walk through a door into another world</li>
-      <li><a href="/glasses-try-on-ar/"><img src="img/glasses.jpg" alt="" width="768" height="432"><b>Glasses Try-On</b></a>Use your camera or a photo</li>
-      <li><a href="/ar-furniture-configurator/"><img src="img/furniture.jpg" alt="" width="768" height="432"><b>Furniture in AR</b></a>Design a chair and place it at real size</li>
-      <li><a href="/cyber-attack-globe/"><img src="img/globe.jpg" alt="" width="768" height="432"><b>Cyberattack Globe</b></a>Where 78 attacks of 2026 happened</li>
-      <li><a href="/xr-physics-sandbox/"><img src="img/physics.jpg" alt="" width="768" height="432"><b>Physics Game</b></a>Learn how things move, in 18 steps</li>
-      <li><a href="/hand-tracking-playground/"><img src="img/hand.jpg" alt="" width="768" height="432" loading="lazy"><b>Hand Tracking</b></a>Draw in the air with your hands</li>
-      <li><a href="/xr-math-visualized/"><img src="img/math.jpg" alt="" width="768" height="432" loading="lazy"><b>XR Maths, Visualised</b></a>Change the numbers and watch</li>
-      <li><a href="/agent-memory-lab/"><img src="img/memory.jpg" alt="" width="768" height="432" loading="lazy"><b>Agent Memory Lab</b></a>See what an AI agent forgets</li>
-      <li><a href="/prompt-injection-lab/"><img src="img/injection.jpg" alt="" width="768" height="432" loading="lazy"><b>Prompt Injection Lab</b></a>See how one invoice can trick an AI</li>
+    <h2>Try it yourself. Nothing to install.</h2>
+    <ul class="shelf">
+      <li class="on"><a href="/cyber-attack-globe/"><span class="shape"><img src="img/try-globe.webp" alt=""></span><b>Cyberattack Globe</b><small>See 2,208 reports from 2026, country by country</small></a></li>
+      <li><a href="/ar-portal-worlds/"><span class="shape"><img src="img/try-door.webp" alt=""></span><b>Portal Worlds</b><small>Walk through a door into another place</small></a></li>
+      <li><a href="/ar-furniture-configurator/"><span class="shape"><img src="img/try-chair.webp" alt=""></span><b>Furniture in AR</b><small>Design a chair, then see it in your room at real size</small></a></li>
+      <li><a href="/xr-physics-sandbox/"><span class="shape"><img src="img/try-physics.webp" alt=""></span><b>Physics Game</b><small>Knock things down and learn how they move</small></a></li>
+      <li><a href="/glasses-try-on-ar/"><span class="shape"><img src="img/try-glasses.webp" alt=""></span><b>Glasses Try-On</b><small>Try a pair of glasses on your own face</small></a></li>
     </ul>
   </section>
 
-  <section id="how">
-    <h2>See how it <mark>works</mark></h2>
-    <div id="which"></div>
-    <div class="story">
-      <div id="scene"><canvas role="img" aria-label="A 3D picture of the step described next to it"></canvas></div>
-      <div>
-        <ol id="steps"></ol>
-        <div class="go"><button id="forward">Next step</button><a id="more" href="#learn">Learn more</a></div>
-      </div>
+  <section id="learn">
+    <h2>Learn it from zero, one step at a time.</h2>
+    <div class="path" style="--c:#1d4ed8">
+      <h3>AI</h3>
+      <ol>
+        <li style="--s:10px"><button type="button" aria-expanded="false" data-time="1 to 2 weeks, free" data-link="/python-for-ai-step-by-step/"><i></i><span>Read simple Python</span></button></li>
+        <li style="--s:21px"><button type="button" aria-expanded="false" data-time="1 week, free to practise" data-link="https://github.com/chhavi-gg/agentic-ai-learning-path#1-talk-to-a-model"><i></i><span>Talk to a model</span></button></li>
+        <li style="--s:32px"><button type="button" aria-expanded="false" data-time="1 week, free to practise" data-link="https://github.com/chhavi-gg/agentic-ai-learning-path#2-give-it-tools"><i></i><span>Give it tools</span></button></li>
+        <li style="--s:43px"><button type="button" aria-expanded="false" data-time="1 to 2 weeks, free to practise" data-link="https://github.com/chhavi-gg/agentic-ai-learning-path#4-let-it-use-your-documents"><i></i><span>Use your documents</span></button></li>
+        <li style="--s:54px"><button type="button" aria-expanded="false" data-time="1 week, free" data-link="https://github.com/chhavi-gg/agentic-ai-learning-path#7-test-it"><i></i><span>Test it</span></button></li>
+        <li style="--s:65px"><button type="button" aria-expanded="false" data-time="1 to 2 weeks, free" data-link="https://github.com/chhavi-gg/agentic-ai-learning-path#8-make-it-safe-then-share-it"><i></i><span>Share it safely</span></button></li>
+      </ol>
+      <div class="open" aria-live="polite" hidden></div>
+    </div>
+    <div class="path" style="--c:#dc2626">
+      <h3>Cloud</h3>
+      <ol>
+        <li style="--s:10px"><button type="button" aria-expanded="false" data-time="30 minutes, no cost" data-link="https://github.com/chhavi-gg/cloud-learning-path#0-set-a-budget-alert"><i></i><span>Set a budget alert</span></button></li>
+        <li style="--s:21px"><button type="button" aria-expanded="false" data-time="1 hour, very small cost" data-link="https://github.com/chhavi-gg/cloud-learning-path#1-put-a-web-page-online"><i></i><span>Put a page online</span></button></li>
+        <li style="--s:32px"><button type="button" aria-expanded="false" data-time="2 hours, delete the database after" data-link="https://github.com/chhavi-gg/cloud-learning-path#3-save-data"><i></i><span>Save data</span></button></li>
+        <li style="--s:43px"><button type="button" aria-expanded="false" data-time="1 hour, some clouds charge per secret" data-link="https://github.com/chhavi-gg/cloud-learning-path#5-hide-a-secret"><i></i><span>Hide a secret</span></button></li>
+        <li style="--s:54px"><button type="button" aria-expanded="false" data-time="2 hours, very small cost" data-link="https://github.com/chhavi-gg/cloud-learning-path#6-notice-when-it-breaks"><i></i><span>Notice when it breaks</span></button></li>
+        <li style="--s:65px"><button type="button" aria-expanded="false" data-time="An evening, pay per use" data-link="https://github.com/chhavi-gg/cloud-learning-path#8-host-an-agent"><i></i><span>Host an agent</span></button></li>
+      </ol>
+      <div class="open" aria-live="polite" hidden></div>
+    </div>
+    <div class="path" style="--c:#0b8a4b">
+      <h3>AR and VR</h3>
+      <ol>
+        <li style="--s:10px"><button type="button" aria-expanded="false" data-time="4 weeks, free" data-link="https://github.com/chhavi-gg/xr-developer-roadmap#step-1-foundations"><i></i><span>One language, a little maths</span></button></li>
+        <li style="--s:21px"><button type="button" aria-expanded="false" data-time="4 weeks, free" data-link="/threejs-step-by-step/"><i></i><span>3D basics</span></button></li>
+        <li style="--s:32px"><button type="button" aria-expanded="false" data-time="4 to 6 weeks, free" data-link="https://github.com/chhavi-gg/xr-developer-roadmap#step-3-your-lane"><i></i><span>Pick your lane</span></button></li>
+        <li style="--s:43px"><button type="button" aria-expanded="false" data-time="3 weeks, free" data-link="https://github.com/chhavi-gg/xr-developer-roadmap#step-4-xr-skills"><i></i><span>What makes XR different</span></button></li>
+        <li style="--s:54px"><button type="button" aria-expanded="false" data-time="2 weeks, free" data-link="https://github.com/chhavi-gg/xr-developer-roadmap#step-5-performance"><i></i><span>Keep it fast</span></button></li>
+        <li style="--s:65px"><button type="button" aria-expanded="false" data-time="1 week, free" data-link="https://github.com/chhavi-gg/xr-developer-roadmap#step-7-show-your-work"><i></i><span>Show your work</span></button></li>
+      </ol>
+      <div class="open" aria-live="polite" hidden></div>
     </div>
   </section>
 </main>
-
-<footer>
-  <p>I run <a href="https://arexa.co">Arexa</a>, an AR and WebAR studio, and <a href="https://bharatxr.co">Bharat XR</a>, a learning community for XR and AI.</p>
-  <p><a href="mailto:chhavi@arexa.co">chhavi@arexa.co</a> <a href="https://www.linkedin.com/in/chhavigg">LinkedIn</a> <a href="https://twitter.com/chhavigg">X</a> <a href="https://www.instagram.com/chhavigg">Instagram</a></p>
+<footer id="hello">
+<svg class="dots end" viewBox="0 0 440 360" width="440" height="360" aria-hidden="true"><circle cx="65" cy="13" r="1"/><circle cx="91" cy="13" r="1.7"/><circle cx="117" cy="13" r="2.4"/><circle cx="143" cy="13" r="3"/><circle cx="169" cy="13" r="3.7"/><circle cx="195" cy="13" r="4.4"/><circle cx="221" cy="13" r="5"/><circle cx="247" cy="13" r="5.7"/><circle cx="273" cy="13" r="6.4"/><circle cx="299" cy="13" r="7"/><circle cx="325" cy="13" r="7.7"/><circle cx="351" cy="13" r="8.4"/><circle cx="377" cy="13" r="9.1"/><circle cx="403" cy="13" r="9.7"/><circle cx="429" cy="13" r="10.4"/><circle cx="91" cy="39" r="1"/><circle cx="117" cy="39" r="1.7"/><circle cx="143" cy="39" r="2.4"/><circle cx="169" cy="39" r="3.1"/><circle cx="195" cy="39" r="3.7"/><circle cx="221" cy="39" r="4.4"/><circle cx="247" cy="39" r="5.1"/><circle cx="273" cy="39" r="5.7"/><circle cx="299" cy="39" r="6.4"/><circle cx="325" cy="39" r="7.1"/><circle cx="351" cy="39" r="7.7"/><circle cx="377" cy="39" r="8.4"/><circle cx="403" cy="39" r="9.1"/><circle cx="429" cy="39" r="9.7"/><circle cx="117" cy="65" r="1.1"/><circle cx="143" cy="65" r="1.7"/><circle cx="169" cy="65" r="2.4"/><circle cx="195" cy="65" r="3.1"/><circle cx="221" cy="65" r="3.7"/><circle cx="247" cy="65" r="4.4"/><circle cx="273" cy="65" r="5.1"/><circle cx="299" cy="65" r="5.7"/><circle cx="325" cy="65" r="6.4"/><circle cx="351" cy="65" r="7.1"/><circle cx="377" cy="65" r="7.7"/><circle cx="403" cy="65" r="8.4"/><circle cx="429" cy="65" r="9.1"/><circle cx="143" cy="91" r="1.1"/><circle cx="169" cy="91" r="1.7"/><circle cx="195" cy="91" r="2.4"/><circle cx="221" cy="91" r="3.1"/><circle cx="247" cy="91" r="3.8"/><circle cx="273" cy="91" r="4.4"/><circle cx="299" cy="91" r="5.1"/><circle cx="325" cy="91" r="5.8"/><circle cx="351" cy="91" r="6.4"/><circle cx="377" cy="91" r="7.1"/><circle cx="403" cy="91" r="7.8"/><circle cx="429" cy="91" r="8.4"/><circle cx="169" cy="117" r="1.1"/><circle cx="195" cy="117" r="1.8"/><circle cx="221" cy="117" r="2.4"/><circle cx="247" cy="117" r="3.1"/><circle cx="273" cy="117" r="3.8"/><circle cx="299" cy="117" r="4.4"/><circle cx="325" cy="117" r="5.1"/><circle cx="351" cy="117" r="5.8"/><circle cx="377" cy="117" r="6.4"/><circle cx="403" cy="117" r="7.1"/><circle cx="429" cy="117" r="7.8"/><circle cx="195" cy="143" r="1.1"/><circle cx="221" cy="143" r="1.8"/><circle cx="247" cy="143" r="2.4"/><circle cx="273" cy="143" r="3.1"/><circle cx="299" cy="143" r="3.8"/><circle cx="325" cy="143" r="4.5"/><circle cx="351" cy="143" r="5.1"/><circle cx="377" cy="143" r="5.8"/><circle cx="403" cy="143" r="6.5"/><circle cx="429" cy="143" r="7.1"/><circle cx="195" cy="169" r="0.5"/><circle cx="221" cy="169" r="1.1"/><circle cx="247" cy="169" r="1.8"/><circle cx="273" cy="169" r="2.5"/><circle cx="299" cy="169" r="3.1"/><circle cx="325" cy="169" r="3.8"/><circle cx="351" cy="169" r="4.5"/><circle cx="377" cy="169" r="5.1"/><circle cx="403" cy="169" r="5.8"/><circle cx="429" cy="169" r="6.5"/><circle cx="221" cy="195" r="0.5"/><circle cx="247" cy="195" r="1.1"/><circle cx="273" cy="195" r="1.8"/><circle cx="299" cy="195" r="2.5"/><circle cx="325" cy="195" r="3.1"/><circle cx="351" cy="195" r="3.8"/><circle cx="377" cy="195" r="4.5"/><circle cx="403" cy="195" r="5.1"/><circle cx="429" cy="195" r="5.8"/><circle cx="247" cy="221" r="0.5"/><circle cx="273" cy="221" r="1.2"/><circle cx="299" cy="221" r="1.8"/><circle cx="325" cy="221" r="2.5"/><circle cx="351" cy="221" r="3.2"/><circle cx="377" cy="221" r="3.8"/><circle cx="403" cy="221" r="4.5"/><circle cx="429" cy="221" r="5.2"/><circle cx="273" cy="247" r="0.5"/><circle cx="299" cy="247" r="1.2"/><circle cx="325" cy="247" r="1.8"/><circle cx="351" cy="247" r="2.5"/><circle cx="377" cy="247" r="3.2"/><circle cx="403" cy="247" r="3.8"/><circle cx="429" cy="247" r="4.5"/><circle cx="299" cy="273" r="0.5"/><circle cx="325" cy="273" r="1.2"/><circle cx="351" cy="273" r="1.9"/><circle cx="377" cy="273" r="2.5"/><circle cx="403" cy="273" r="3.2"/><circle cx="429" cy="273" r="3.9"/><circle cx="325" cy="299" r="0.5"/><circle cx="351" cy="299" r="1.2"/><circle cx="377" cy="299" r="1.9"/><circle cx="403" cy="299" r="2.5"/><circle cx="429" cy="299" r="3.2"/><circle cx="351" cy="325" r="0.5"/><circle cx="377" cy="325" r="1.2"/><circle cx="403" cy="325" r="1.9"/><circle cx="429" cy="325" r="2.5"/><circle cx="377" cy="351" r="0.6"/><circle cx="403" cy="351" r="1.2"/><circle cx="429" cy="351" r="1.9"/></svg>
+  <div class="in">
+    <h2><a href="mailto:chhavi@arexa.co">Come and say hello <img class="me" src="img/me.webp" width="220" height="220" alt=""></a></h2>
+    <div class="places">
+      <div><h3>Where I write</h3><p><a href="https://medium.com/@chhavigg"><i style="--i:url(img/medium.svg)"></i>Medium</a>
+        <a href="https://substack.com/@chhavigg"><i style="--i:url(img/substack.svg)"></i>Substack</a>
+        <a href="https://dev.to/chhavigg"><i style="--i:url(img/devdotto.svg)"></i>dev.to</a>
+        <a href="https://chhavigg.hashnode.dev"><i style="--i:url(img/hashnode.svg)"></i>Hashnode</a>
+        <a href="https://builder.aws.com/community/@chhavigg"><i style="--i:url(img/amazonaws.svg)"></i>AWS Builder Center</a></p></div>
+      <div><h3>Where I talk</h3><p><a href="https://www.linkedin.com/in/chhavigg"><i style="--i:url(img/linkedin.svg)"></i>LinkedIn</a>
+        <a href="https://www.instagram.com/chhavigg"><i style="--i:url(img/instagram.svg)"></i>Instagram</a>
+        <a href="https://x.com/chhavigg"><i style="--i:url(img/x.svg)"></i>X</a></p></div>
+      <div><h3>Where I build</h3><p><a href="https://github.com/chhavi-gg"><i style="--i:url(img/github.svg)"></i>GitHub</a></p></div>
+    </div>
+    <p class="who">Chhavi Garg, founder of <a href="https://arexa.co">Arexa</a> and <a href="https://bharatxr.co">Bharat XR</a></p>
+  </div>
 </footer>
 </body>
 </html>
